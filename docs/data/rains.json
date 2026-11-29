@@ -24,5 +24,49 @@
     ],
     "source": "pool",
     "forced": false
+  },
+  {
+    "id": "20261129-1301",
+    "at": "2026-11-29T13:01:00+11:00",
+    "mushrooms": [
+      {
+        "species": "猴头菇",
+        "title": "莫言接受本报专访，谈AI以及其他——“作家最宝贵的是原创能力”",
+        "what": "莫言在牛津接受专访，谈 AI 会不会取代作家。",
+        "why": "对应文学里的莫言，也和你手上这个 AI 产品有关。",
+        "url": "https://www.news.cn/politics/20260529/eb74650f15c84ceda9983be8340bb1ac/c.html",
+        "source": "新华每日电讯",
+        "edible": "能吃",
+        "feed": "文学",
+        "lost": false,
+        "id": "20261129-1301-1",
+        "links": {
+          "好吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%A5%BD%E5%90%83%2020261129-1301-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "难吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E9%9A%BE%E5%90%83%2020261129-1301-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "还想要": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E8%BF%98%E6%83%B3%E8%A6%81%2020261129-1301-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "别再带": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%88%AB%E5%86%8D%E5%B8%A6%2020261129-1301-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82"
+        }
+      },
+      {
+        "species": "鸡枞",
+        "title": "iFixit tears down iPhone Duo, finds possible causes of early screen failures",
+        "what": "iFixit 拆了苹果第一台折叠屏，给出它评过的折叠屏里最高的可修复分。",
+        "why": "对应硬件拆解，文中还有屏幕早期故障的线索。",
+        "url": "https://9to5mac.com/2026/10/25/ifixit-tears-down-iphone-duo-finds-possible-causes-of-early-screen-failures/",
+        "source": "9to5Mac",
+        "edible": "能吃",
+        "feed": "设计",
+        "lost": false,
+        "id": "20261129-1301-2",
+        "links": {
+          "好吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%A5%BD%E5%90%83%2020261129-1301-2&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "难吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E9%9A%BE%E5%90%83%2020261129-1301-2&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "还想要": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E8%BF%98%E6%83%B3%E8%A6%81%2020261129-1301-2&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "别再带": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%88%AB%E5%86%8D%E5%B8%A6%2020261129-1301-2&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82"
+        }
+      }
+    ],
+    "source": "pool",
+    "forced": false
   }
 ]
