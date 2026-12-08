@@ -68,5 +68,31 @@
     ],
     "source": "pool",
     "forced": false
+  },
+  {
+    "id": "20261208-1256",
+    "at": "2026-12-08T12:56:00+11:00",
+    "mushrooms": [
+      {
+        "species": "猴头菇",
+        "title": "‘One Hundred Years of Solitude – Part 2’ Netflix Review: Family Drama Meets Historical Reckoning",
+        "what": "《百年孤独》剧集第二部的长评，说后半部更多落在马孔多的政治和经济变迁上。",
+        "why": "对应文学里的马尔克斯改编。只是一家影评的看法，先闻闻。",
+        "url": "https://www.micropsiacine.com/2026/08/one-hundred-years-of-solitude-part-2-netflix-review-family-drama-meets-historical-reckoning/",
+        "source": "Micropsia",
+        "edible": "先闻闻",
+        "feed": "文学",
+        "lost": false,
+        "id": "20261208-1256-1",
+        "links": {
+          "好吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%A5%BD%E5%90%83%2020261208-1256-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "难吃": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E9%9A%BE%E5%90%83%2020261208-1256-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "还想要": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E8%BF%98%E6%83%B3%E8%A6%81%2020261208-1256-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82",
+          "别再带": "https://github.com/x1528045870/mogu-yuhou/issues/new?title=%E5%88%AB%E5%86%8D%E5%B8%A6%2020261208-1256-1&body=%E7%9B%B4%E6%8E%A5%E6%8F%90%E4%BA%A4%E5%B0%B1%E8%A1%8C%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%86%99%E5%88%AB%E7%9A%84%E3%80%82"
+        }
+      }
+    ],
+    "source": "pool",
+    "forced": false
   }
 ]
